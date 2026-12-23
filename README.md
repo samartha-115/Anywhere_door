@@ -13,3 +13,9 @@ The **Anywhere Door** creates a temporary, stabilized spatial portal inside a po
 - **Voice & Map Targeting:** Accepts spoken place names, pin-dropped map coordinates, or saved favorite locations.
 - **Destination Safety Lock:** Prevents unauthorized users from opening portals and blocks openings into solid obstacles.
 - **Threshold Pressure Shield:** Automatically equalizes air pressure and temperature across the doorway before you step through.
+
+## Version 2.0 Upgrades
+- **Environmental Hazard Scanner:** Pre-scans the destination side for toxic gases, extreme heat, or underwater pressure and warns before the door opens.
+- **Quick-Dial Portal Presets:** Stores one-tap favorite destinations (Home, School, Lab, Orbit Station) for instant access.
+- **Extended Interplanetary Range:** Expands coordinate lock beyond Earth to orbital habitats and nearby moons.
+
